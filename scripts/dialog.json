@@ -1,0 +1,38 @@
+{
+    "first":{
+        "txt":"hello me yoda",
+        "choice":[
+            {
+                "text":"1)hello",
+                "next":"a"
+            },
+            {
+                "text":"2)i am bisy",
+                "next":"a"
+            }
+        ]
+    },
+    "a":{
+        "txt":"it is zombie apocalips.you must survive",
+        "choice":[
+            {
+                "text":"ok",
+                "next":"b"
+            },
+           {
+                "text":"shut it",
+                "next":"z"
+            }
+        ]
+    },
+    "b":{
+        "txt":"there are three types of zombaliens:glupix,glupon,glupglup glupix is weak and stupid glupon is also weak but inteligent glupglup is strong but very stupid he can one shot you",
+        "choice":[
+            {
+                "text":"ok",
+                "next":"z"
+            }
+        ]
+    },
+    "start point":"first"
+}
